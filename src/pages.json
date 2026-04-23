@@ -1,0 +1,268 @@
+{
+  "pages": [
+    //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+    {
+      "path": "pages/user/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/index/encourse/index",
+      "style": {
+        "navigationBarTitleText": "创建课程"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "主页"
+      }
+    },
+    {
+      "path": "pages/aboutme/index",
+      "style": {
+        "navigationBarTitleText": "关于我"
+      }
+    },
+
+    {
+      "path": "pages/user/register/index",
+      "style": {
+        "navigationBarTitleText": "注册"
+      }
+    },
+    {
+      "path": "pages/index/courseware/courseware",
+      "style": {
+        "navigationBarTitleText": "课件库"
+      }
+    },
+    {
+      "path": "pages/index/paper/paper",
+      "style": {
+        "navigationBarTitleText": "试卷库"
+      }
+    },
+    {
+      "path": "pages/user/me/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/user/userInfo/index",
+      "style": {
+        "navigationBarTitleText": "修改用户信息"
+      }
+    },
+	{
+	  "path": "pages/video/index",
+	  "style": {
+	    "navigationBarTitleText": "网课学习"
+	  }
+	},
+	{
+	  "path": "pages/chat/index",
+	  "style": {
+	    "navigationBarTitleText": "AI问答小助手"
+	  }
+	},
+	{
+		"path": "pages/videoPlayer/index",
+		"style": {
+		  "navigationBarTitleText": "视频播放"
+		}
+	},
+	{
+		"path": "pages/reply/index",
+		"style": {
+			"navigationBarTitleText": "评论回复"
+		}
+	},
+	{
+		"path": "pages/historyChat/index",
+		"style": {
+			"navigationBarTitleText": "历史提问"
+		}
+	},
+	{
+		"path": "pages/historyChat/historyChatDetail/index",
+		"style": {
+			"navigationBarTitleText": "历史提问详情"
+		}
+	},
+	{
+		"path": "pages/collectedVideo/index",
+		"style": {
+			"navigationBarTitleText": "我的收藏"
+		}
+	},
+	{
+		"path": "pages/pointsMall/index",
+		"style": {
+			"navigationBarTitleText": "积分商城"
+		}
+	},
+	{
+		"path": "pages/exercise/index",
+		"style": {
+			"navigationBarTitleText": "简单练习"
+		}
+	},
+	{
+		"path": "pages/exercise/exerciseDetail/index",
+		"style": {
+			"navigationBarTitleText": "简单练习"
+		}
+	},
+	{
+		"path": "pages/exercise/exerciseResult/index",
+		"style": {
+			"navigationBarTitleText": "练习结果"
+		}
+	},
+	{
+		"path": "pages/exercise/exerciseAnalysis/index",
+		"style": {
+			"navigationBarTitleText": "答案解析"
+		}
+	},
+	{
+		"path": "pages/exercise/exerciseHistory/index",
+		"style": {
+			"navigationBarTitleText": "历史练习记录"
+		}
+	},
+	{
+		"path": "pages/checkin/index",
+		"style": {
+			"navigationBarTitleText": "今日打卡"
+		}
+	},
+	{
+		"path": "pages/rank/index",
+		"style": {
+			"navigationBarTitleText": "学习排行榜"
+		}
+	}
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "usingComponents": {
+      "van-button": "/wxcomponents/vant/button/index",
+      "van-field": "/wxcomponents/vant/field/index",
+      "van-toast": "/wxcomponents/vant/toast/index",
+      "van-icon": "/wxcomponents/vant/icon/index",
+      "van-row": "/wxcomponents/vant/row/index",
+      "van-col": "/wxcomponents/vant/col/index",
+      "van-popup": "/wxcomponents/vant/popup/index",
+      "van-cell": "/wxcomponents/vant/cell/index",
+      "van-cell-group": "/wxcomponents/vant/cell-group/index",
+      "van-action-sheet": "/wxcomponents/vant/action-sheet/index",
+      "van-dialog": "/wxcomponents/vant/dialog/index",
+      "van-divider": "/wxcomponents/vant/divider/index",
+      "van-image": "/wxcomponents/vant/image/index",
+      "van-radio": "/wxcomponents/vant/radio/index",
+      "van-radio-group": "/wxcomponents/vant/radio-group/index",
+      "van-grid": "/wxcomponents/vant/grid/index",
+      "van-grid-item": "/wxcomponents/vant/grid-item/index",
+      "van-tab": "/wxcomponents/vant/tab/index",
+      "van-tabs": "/wxcomponents/vant/tabs/index",
+      "van-overlay": "/wxcomponents/vant/overlay/index",
+      "van-uploader": "/wxcomponents/vant/uploader/index",
+      "van-dropdown-menu": "wxcomponents/vant/dropdown-menu/index",
+      "van-dropdown-item": "wxcomponents/vant/dropdown-item/index",
+      "van-count-down": "wxcomponents/vant/count-down/index"
+    }
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#3cc51f",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    // "list": [
+    //   {
+    //     "pagePath": "pages/index/index",
+    //     "iconPath": "static/icon/classroom.png",
+    //     "selectedIconPath": "static/icon/classroom-active.png",
+    //     "text": "课堂"
+    //   },
+    //   {
+    //     "pagePath": "pages/index/index",
+    //     "text": "课后复习"
+    //   },
+    //   {
+    //     "pagePath": "pages/index/index",
+    //     "text": "讨论"
+    //   },
+    //   {
+    //     "pagePath": "pages/index/index",
+    //     "text": "签到"
+    //   },
+    //   {
+    //     "pagePath": "pages/user/me/index",
+    //     "iconPath": "static/icon/me.png",
+    //     "selectedIconPath": "static/icon/me-active.png",
+    //     "text": "我的"
+    //   }
+    // ]
+	"list": [
+	 //  {
+		// "pagePath": "pages/index/index",
+		// "iconPath": "static/icon/classroom.png",
+		// "selectedIconPath": "static/icon/classroom-active.png",
+		// "text": "主页"
+	 //  },
+	  // {
+	  //   "pagePath": "pages/classroom/index",
+	  //   "iconPath": "static/icon/classroom.png",
+	  //   "selectedIconPath": "static/icon/classroom-active.png",
+	  //   "text": "课堂"
+	  // },
+	  {
+	    "pagePath": "pages/video/index",
+		"iconPath": "static/icon/lessons.png",
+		"selectedIconPath": "static/icon/lessons-active.png",
+	    "text": "网课学习"
+	  },
+	  {
+	    "pagePath": "pages/chat/index",
+		"iconPath": "static/icon/AI.png",
+		"selectedIconPath": "static/icon/AI-active.png",
+	    "text": "AI问答小助手"
+	  },
+	  {
+	    "pagePath": "pages/exercise/index",
+		"iconPath": "static/icon/practice.png",
+		"selectedIconPath": "static/icon/practice-active.png",
+	    "text": "在线练习"
+	  },
+	  {
+	    "pagePath": "pages/user/me/index",
+	    "iconPath": "static/icon/me.png",
+	    "selectedIconPath": "static/icon/me-active.png",
+	    "text": "我的"
+	  }
+	]
+  },
+  "condition": {
+    //模式配置，仅开发期间生效
+    "current": 0,
+    //当前激活的模式(list 的索引项)
+    "list": [
+      {
+        "name": "",
+        //模式名称
+        "path": "",
+        //启动页面，必选
+        "query": ""
+        //启动参数，在页面的onLoad函数里面得到
+      }
+    ]
+  },
+  "debug": true
+}
